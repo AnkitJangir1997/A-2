@@ -202,15 +202,18 @@ img {
 ========================= */
 
 .specimen {
+  max-width: 400px;
+  width: 100%;
   position: absolute;
   top: 52%;
   left: 49%;
   width: 400px;
-  transform: translate(-50%, -50%);
+  transform: translate(-51%, -48%);
   z-index: 50;
 }
 
 .specimen img {
+  width: 100%;
   object-fit: cover;
 }
 
